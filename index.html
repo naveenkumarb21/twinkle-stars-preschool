@@ -27,7 +27,7 @@ section{padding:90px 6%;position:relative;overflow-x:clip}
 .btn.alt{background:#fff;color:var(--ink);box-shadow:0 10px 0 -4px #d9d3ff,0 18px 30px -8px rgba(80,70,160,.3)}
 /* nav */
 header{position:fixed;inset:0 0 auto;z-index:50;height:70px;display:flex;align-items:center;justify-content:center;padding:0 80px;background:#0a1f44;box-shadow:0 6px 18px -8px rgba(10,31,68,.6);transition:background .4s,box-shadow .4s,opacity .4s}
-.logo{text-align:center;transition:opacity .3s,transform .3s;font:800 1.9rem 'Baloo 2',cursive;text-transform:uppercase;letter-spacing:.5px;text-decoration:none;color:#d4af37}
+.logo{text-align:center;transition:opacity .3s,transform .3s;font:800 clamp(.7rem,4.3vw,2.6rem)/1 'Baloo 2',cursive;white-space:nowrap;text-transform:uppercase;letter-spacing:.5px;text-decoration:none;color:#d4af37}
 header.sc{background:transparent;box-shadow:none;pointer-events:none}
 header.sc .logo{opacity:0;transform:translateY(-20px)}
 header.sc .burger{pointer-events:auto}
@@ -195,7 +195,7 @@ footer .row{padding:4px 0;font-size:.95rem}
 @media(max-width:900px){.ft{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.ft,.vi{grid-template-columns:1fr}.fbar{justify-content:center;text-align:center;padding-bottom:84px}.adm .btn{width:100%;justify-content:center}}
 @media(max-width:900px){.hero .wrap,.two,.fg{grid-template-columns:1fr}.hero{text-align:center}.hero p{margin-inline:auto}.ctas{justify-content:center}.six{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.car{grid-template-columns:1fr 1fr}}
-@media(max-width:580px){header{padding:0 70px}.burger{width:48px;height:48px;font-size:1.6rem;top:11px}section{padding:70px 5%}.six{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.car{grid-template-columns:1fr}.stat{padding:16px 6px 12px;border-radius:20px}.stat .lbl{font-size:.8rem}.stats{gap:14px}.logo{font-size:.95rem;letter-spacing:.2px;line-height:1.05}}
+@media(max-width:580px){header{padding:0 54px}.burger{width:42px;height:42px;font-size:1.4rem;top:14px;right:8px}section{padding:70px 5%}.six{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.car{grid-template-columns:1fr}.stat{padding:16px 6px 12px;border-radius:20px}.stat .lbl{font-size:.8rem}.stats{gap:14px}.logo{letter-spacing:.2px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv-in,.sx{opacity:1;transform:none}}
 </style>
 </head>
