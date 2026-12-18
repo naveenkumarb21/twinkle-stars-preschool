@@ -11,13 +11,13 @@
 <style>
 :root{--sky:#2db7ff;--lav:#b08cff;--peach:#ff9a4d;--yel:#ffd21f;--pink:#ff5fae;--mint:#2eea9f;--ink:#111;--soft:#6b6a8c;--r:28px;--sh:0 18px 40px -14px rgba(80,70,160,.35)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:hidden;max-width:100%}
 body{font-family:Nunito,sans-serif;color:var(--ink);background:#fffaf3;overflow-x:hidden;line-height:1.6}
 h1,h2,h3,.logo{font-family:'Baloo 2',cursive;line-height:1.1}
 img{max-width:100%;display:block}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-section{padding:90px 6%;position:relative}
+section{padding:90px 6%;position:relative;overflow-x:clip}
 .wrap{max-width:1180px;margin:auto;position:relative;z-index:2}
 .h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;text-align:center;margin-bottom:44px}
 .sub{text-align:center;color:var(--soft);max-width:560px;margin:0 auto 48px}
@@ -26,12 +26,12 @@ section{padding:90px 6%;position:relative}
 .btn:active{transform:translateY(3px);box-shadow:0 4px 0 -2px #5b4fd0}
 .btn.alt{background:#fff;color:var(--ink);box-shadow:0 10px 0 -4px #d9d3ff,0 18px 30px -8px rgba(80,70,160,.3)}
 /* nav */
-header{position:fixed;inset:0 0 auto;z-index:50;height:70px;display:flex;align-items:center;justify-content:center;background:#0a1f44;box-shadow:0 6px 18px -8px rgba(10,31,68,.6);transition:background .4s,box-shadow .4s,opacity .4s}
-.logo{transition:opacity .3s,transform .3s;font:800 1.9rem 'Baloo 2',cursive;text-transform:uppercase;letter-spacing:.5px;text-decoration:none;color:#d4af37}
+header{position:fixed;inset:0 0 auto;z-index:50;height:70px;display:flex;align-items:center;justify-content:center;padding:0 80px;background:#0a1f44;box-shadow:0 6px 18px -8px rgba(10,31,68,.6);transition:background .4s,box-shadow .4s,opacity .4s}
+.logo{text-align:center;transition:opacity .3s,transform .3s;font:800 1.9rem 'Baloo 2',cursive;text-transform:uppercase;letter-spacing:.5px;text-decoration:none;color:#d4af37}
 header.sc{background:transparent;box-shadow:none;pointer-events:none}
 header.sc .logo{opacity:0;transform:translateY(-20px)}
 header.sc .burger{pointer-events:auto}
-.burger{position:absolute;right:5%;width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,#ff3d81,#7b2ff7);color:#fff;box-shadow:0 10px 22px -6px rgba(123,47,247,.55);font-size:1.9rem;line-height:1;cursor:pointer;transition:transform .3s}
+.burger{position:fixed;top:7px;right:max(12px,3%);z-index:70;width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,#ff3d81,#7b2ff7);color:#fff;box-shadow:0 10px 22px -6px rgba(123,47,247,.55);font-size:1.9rem;line-height:1;cursor:pointer;transition:transform .3s}
 .burger:hover{transform:rotate(90deg) scale(1.08)}
 .menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,84vw);z-index:60;background:linear-gradient(160deg,#7b6cff,#ff7eb3 65%,#ffb86b);display:flex;flex-direction:column;gap:6px;padding:88px 22px 24px;border-radius:32px 0 0 32px;box-shadow:-20px 0 50px rgba(43,42,76,.3);transform:translateX(105%);transition:transform .45s cubic-bezier(.7,0,.2,1),visibility .45s;visibility:hidden;overflow-y:auto}
 .menu.open{transform:none;visibility:visible}
@@ -65,14 +65,13 @@ header.sc .burger{pointer-events:auto}
 .logobox .fb{position:absolute;font-size:5rem;z-index:0}
 .logobox img{position:relative;z-index:1}
 @keyframes morph{50%{border-radius:56% 44% 46% 54%/44% 56% 44% 56%}}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .stat{position:relative;border-radius:28px;padding:22px 10px 18px;text-align:center;color:#fff;background:var(--g);border:4px solid #fff;box-shadow:0 12px 0 -4px var(--c),0 22px 30px -10px var(--c);transition:transform .3s;overflow:hidden}
 .stat:before{content:"";position:absolute;width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,.22);top:-30px;right:-24px}
 .stat:hover{transform:translateY(-6px) rotate(-1.5deg)}
 .stat em{font-style:normal;display:block;font-size:1.8rem}
 .stat b{display:block;font:800 clamp(1.9rem,4.4vw,3rem)/1.1 'Baloo 2';text-shadow:0 3px 0 rgba(0,0,0,.18)}
 .stat .lbl{font:800 .95rem 'Baloo 2';margin-top:4px}
-.abox{color:#111;font-size:1.05rem;background:#e8d3a9;border:3px solid #000;border-radius:26px;padding:26px 28px;box-shadow:8px 8px 0 rgba(0,0,0,.25),0 20px 36px -12px rgba(0,0,0,.3)}
 /* contact */
 #contact{background:#fff}
 #gallery{background:#fff}
@@ -120,10 +119,13 @@ header.sc .burger{pointer-events:auto}
 .av{width:140px;height:140px;border-radius:50%;margin:0 auto 16px;border:6px solid #fff;box-shadow:0 10px 24px -6px rgba(0,0,0,.25);overflow:hidden;background:#fff;display:grid;place-items:center;font:800 2.6rem 'Baloo 2';position:relative}
 .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bn{height:96px;margin:0 -22px;background:rgba(255,255,255,.4) radial-gradient(circle at 18% 120%,rgba(255,255,255,.55) 0 28%,transparent 29%),radial-gradient(circle at 88% 0,rgba(255,255,255,.4) 0 24%,transparent 25%)}
-.t{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 36px;gap:1px;border:6px solid #fff;box-shadow:0 0 0 4px var(--c),var(--sh)}
+.t{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4cqw 9cqw;gap:1px;border:6px solid #fff;box-shadow:0 0 0 4px var(--c),var(--sh)}
 .t .bn{display:none}
-.t .av{width:140px;height:140px;margin:0 auto 6px;font-size:2.8rem;flex:none}
-.t h3{font-size:1.3rem}
+.t{container-type:inline-size}
+.t .av{color:#111;width:38cqw;height:38cqw;margin:0 auto 1.6cqw;font-size:clamp(1.4rem,10cqw,2.8rem);flex:none}
+.t h3{font-size:clamp(.95rem,5.6cqw,1.3rem)}
+.t .pos,.t>div:not(.av):not(.bn){font-size:clamp(.72rem,3.7cqw,.95rem);line-height:1.25}
+.t .q{font-size:clamp(.7rem,3.4cqw,.88rem)!important;padding:.2em .9em}
 .t .q{margin-top:6px}
 @media(max-width:580px){.t{max-width:340px;width:100%;margin-inline:auto}}
 .t h3{font-size:1.4rem}.t .pos{font-weight:700;color:inherit}
@@ -141,13 +143,6 @@ header.sc .burger{pointer-events:auto}
 .rv p{margin:10px 0 0;color:inherit}
 .who{padding-left:12px;display:flex;gap:12px;align-items:center;font-weight:700}
 .who i{font:800 1.1rem 'Baloo 2';font-style:normal;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--t,#111)}
-/* footer */
-footer{background:linear-gradient(135deg,#1b1340,#3a1c71,#0f0c29);color:#d9d6ff;padding:70px 6% 30px;position:relative}
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px;max-width:1180px;margin:auto}
-footer h3{color:#fff;margin-bottom:12px}
-footer a{display:block;text-decoration:none;padding:3px 0;transition:.2s}
-footer a:hover{color:var(--yel);transform:translateX(5px)}
-.copy{text-align:center;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:.9rem}
 .wa{position:fixed;right:22px;bottom:22px;z-index:41;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.9rem;text-decoration:none;animation:pulse 2.4s infinite;transition:transform .2s}
 .wa svg{width:32px;height:32px;fill:#fff}
 .wa:hover{transform:scale(1.1)}
@@ -167,13 +162,38 @@ main section:not(#about)::after{content:"★";position:absolute;top:-17px;left:5
 .h2:after{content:"";display:block;width:120px;height:6px;border-radius:6px;margin:12px auto 0;background:linear-gradient(90deg,#7b6cff,#ff4fa3,#ffd21f);transition:width 1s .3s}
 .h2.rv-in:after{width:0}
 .h2.rv-in.in:after{width:120px}
-.abox{transition:transform .35s,box-shadow .35s}
-.abox:hover{transform:translateY(-6px);box-shadow:12px 12px 0 rgba(0,0,0,.3),0 26px 40px -12px rgba(0,0,0,.35)}
 .btn{animation:wob 3s ease-in-out infinite}
 @keyframes wob{0%,90%,100%{transform:none}95%{transform:scale(1.07) rotate(-2deg)}}
 
+/* admissions + footer */
+#admissions{background:linear-gradient(135deg,#0a1f44,#123a7a 55%,#0a1f44);color:#fff;text-align:center}
+#admissions .h2{color:#d4af37}
+#admissions .lead{max-width:640px;margin:-20px auto 34px;color:#e8eefc;font-size:1.1rem}
+.adm{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:34px}
+.adm .btn{display:inline-flex;align-items:center;gap:8px;background:#d4af37;color:#0a1f44;box-shadow:0 8px 0 -3px #8a6d14,0 16px 26px -8px rgba(0,0,0,.5)}
+.adm .btn.wa2{background:#25d366;color:#06361b;box-shadow:0 8px 0 -3px #128a42,0 16px 26px -8px rgba(0,0,0,.5)}
+.adm .btn.ln{background:transparent;color:#fff;border:2px solid #d4af37;box-shadow:none}
+.vi{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:820px;margin:auto;text-align:left}
+.vi div{background:rgba(255,255,255,.08);border:1px solid rgba(212,175,55,.5);border-radius:20px;padding:18px 22px}
+.vi small{display:block;color:#d4af37;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+.vi b{font-size:1.05rem}
+footer{background:#06142e;color:#c9d3ea;padding:64px 6% 0;position:relative;overflow-x:clip}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1.3fr 1.1fr;gap:36px;max-width:1180px;margin:auto}
+footer h3{color:#d4af37;font-size:1.2rem;margin-bottom:14px;letter-spacing:.04em}
+footer .brand{font:800 1.5rem 'Baloo 2';color:#d4af37;text-transform:uppercase;line-height:1.1;margin-bottom:10px}
+footer p{font-size:.95rem}
+footer a{display:block;color:#c9d3ea;text-decoration:none;padding:4px 0;transition:color .2s,transform .2s;word-break:break-word}
+footer a:hover{color:#d4af37;transform:translateX(5px)}
+footer .row{padding:4px 0;font-size:.95rem}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:42px;height:42px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.6)}
+.soc a:hover{background:#d4af37;transform:translateY(-3px)}
+.fbar{max-width:1180px;margin:46px auto 0;padding:20px 0 24px;border-top:1px solid rgba(212,175,55,.35);display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;font-size:.88rem}
+.fbar a{display:inline;padding:0}
+@media(max-width:900px){.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.ft,.vi{grid-template-columns:1fr}.fbar{justify-content:center;text-align:center;padding-bottom:84px}.adm .btn{width:100%;justify-content:center}}
 @media(max-width:900px){.hero .wrap,.two,.fg{grid-template-columns:1fr}.hero{text-align:center}.hero p{margin-inline:auto}.ctas{justify-content:center}.six{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.car{grid-template-columns:1fr 1fr}}
-@media(max-width:580px){section{padding:70px 5%}.six{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.car{grid-template-columns:1fr}.stat{padding:16px 6px 12px;border-radius:20px}.stat .lbl{font-size:.72rem}.stats{gap:10px}.logo{font-size:.85rem;letter-spacing:.3px;margin-right:34px}}
+@media(max-width:580px){header{padding:0 70px}.burger{width:48px;height:48px;font-size:1.6rem;top:11px}section{padding:70px 5%}.six{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.car{grid-template-columns:1fr}.stat{padding:16px 6px 12px;border-radius:20px}.stat .lbl{font-size:.8rem}.stats{gap:14px}.logo{font-size:.95rem;letter-spacing:.2px;line-height:1.05}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv-in,.sx{opacity:1;transform:none}}
 </style>
 </head>
@@ -185,7 +205,7 @@ main section:not(#about)::after{content:"★";position:absolute;top:-17px;left:5
 <div class="bk" id="bk"></div>
 <nav class="menu" id="menu" aria-label="Main menu">
   <button class="close" id="close" aria-label="Close menu">✕</button>
-  <a href="#about">About</a><a href="#contact">Contact</a><a href="#gallery">Gallery</a><a href="#facilities">Facilities</a><a href="#activities">Activities</a><a href="#team">Our Team</a><a href="#reviews">Reviews</a>
+  <a href="#about">About</a><a href="#contact">Contact</a><a href="#gallery">Gallery</a><a href="#facilities">Facilities</a><a href="#activities">Activities</a><a href="#team">Our Team</a><a href="#reviews">Reviews</a><a href="#admissions">Admissions</a>
 </nav>
 
 <main id="top">
@@ -200,9 +220,8 @@ main section:not(#about)::after{content:"★";position:absolute;top:-17px;left:5
           <div class="stat" style="--g:linear-gradient(135deg,#4facfe,#7b6cff);--c:#5b4fd0"><em>🏆</em><b><span class="count" data-to="10">0</span>+</b><div class="lbl">Years of Experience</div></div>
           <div class="stat" style="--g:linear-gradient(135deg,#ff9ac4,#ff5e8a);--c:#d63a6a"><em>😊</em><b><span class="count" data-to="1000">0</span>+</b><div class="lbl">Happy Students</div></div>
           <div class="stat" style="--g:linear-gradient(135deg,#ffc83d,#ff7a18);--c:#d9680f"><em>⭐</em><b><span class="count" data-to="4.5" data-d="1">0</span>/5</b><div class="lbl">Google Rating</div></div>
+          <div class="stat" style="--g:linear-gradient(135deg,#34d86a,#12a150);--c:#0e7c3c"><em>👩‍🏫</em><b><span class="count" data-to="5">0</span>+</b><div class="lbl">Experienced Teachers</div></div>
         </div>
-        <div class="abox"><p>Twinkle Stars Preschool is a joyful and nurturing learning environment where little minds blossom and bright futures begin. We are dedicated to providing quality early childhood education through creative learning, interactive activities, and personalized attention. Our experienced and caring teachers encourage every child to explore, imagine, discover, and develop essential life skills in a safe and friendly atmosphere. With engaging classrooms, exciting indoor and outdoor activities, and a child-centred approach, we focus on the overall intellectual, physical, social, and emotional development of every child. At Twinkle Stars Preschool, we believe every child is unique, every smile matters, and every little star deserves to shine!</p></div>
-      </div>
     </div>
   </div>
 </section>
@@ -261,8 +280,34 @@ main section:not(#about)::after{content:"★";position:absolute;top:-17px;left:5
     <div class="car" id="car" tabindex="0" aria-label="Parent reviews"></div>
   </div>
 </section>
+<section id="admissions">
+  <div class="wrap">
+    <h2 class="h2 rv-in">Visit Us for Admissions</h2>
+    <p class="lead rv-in">Admissions are open. Come and see our classrooms, meet our teachers and find out how your little star will learn, play and shine with us.</p>
+    <div class="adm rv-in">
+      <a class="btn" href="tel:9876543210">📞 Call Now</a>
+      <a class="btn wa2" href="https://wa.me/919876543210?text=Hello%20Twinkle%20Stars%20Preschool%2C%20I%20would%20like%20to%20know%20about%20admissions" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      <a class="btn ln" href="mailto:tspreschool@gmail.com?subject=Admission%20Enquiry">✉️ Email Enquiry</a>
+    </div>
+    <div class="vi">
+      <div class="rv-in"><small>Address</small><b>No-7, Gandhi Nagar, Chennai</b></div>
+      <div class="rv-in" style="--dl:.1s"><small>School Hours</small><b>9:00 AM – 3:00 PM</b></div>
+    </div>
+  </div>
+</section>
 </main>
 
+
+<footer>
+  <div class="ft">
+    <div><div class="brand">Twinkle Stars Preschool</div><p>A caring preschool in Gandhi Nagar, Chennai, helping every little star learn, play and shine.</p>
+      <div class="soc"><a href="https://www.instagram.com/twinklestars_preschool" target="_blank" rel="noopener" aria-label="Instagram">📸</a><a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a><a href="mailto:tspreschool@gmail.com" aria-label="Email">✉️</a></div></div>
+    <div><h3>Quick Links</h3><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#facilities">Facilities</a><a href="#activities">Activities</a><a href="#team">Our Team</a><a href="#reviews">Reviews</a><a href="#admissions">Admissions</a></div>
+    <div><h3>Contact Us</h3><div class="row">🏫 No-7, Gandhi Nagar, Chennai</div><a href="tel:9876543210">📞 9876543210</a><a href="mailto:tspreschool@gmail.com">✉️ tspreschool@gmail.com</a><a href="https://www.instagram.com/twinklestars_preschool" target="_blank" rel="noopener">📸 @twinklestars_preschool</a></div>
+    <div><h3>School Hours</h3><div class="row">🕘 9:00 AM – 3:00 PM</div></div>
+  </div>
+  <div class="fbar"><span>© 2026 Twinkle Stars Preschool. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
+</footer>
 <a class="wa" href="https://wa.me/919876543210?text=Hello%20Twinkle%20Stars%20Preschool" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
 
 <script>
