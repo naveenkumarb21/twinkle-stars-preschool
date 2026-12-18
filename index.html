@@ -119,10 +119,12 @@ header.sc .burger{pointer-events:auto}
 .av{width:140px;height:140px;border-radius:50%;margin:0 auto 16px;border:6px solid #fff;box-shadow:0 10px 24px -6px rgba(0,0,0,.25);overflow:hidden;background:#fff;display:grid;place-items:center;font:800 2.6rem 'Baloo 2';position:relative}
 .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bn{height:96px;margin:0 -22px;background:rgba(255,255,255,.4) radial-gradient(circle at 18% 120%,rgba(255,255,255,.55) 0 28%,transparent 29%),radial-gradient(circle at 88% 0,rgba(255,255,255,.4) 0 24%,transparent 25%)}
-.t{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4cqw 9cqw;gap:1px;border:6px solid #fff;box-shadow:0 0 0 4px var(--c),var(--sh)}
+.t{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;gap:1px;border:6px solid #fff;box-shadow:0 0 0 4px var(--c),var(--sh)}
 .t .bn{display:none}
 .t{container-type:inline-size}
-.t .av{color:#111;width:38cqw;height:38cqw;margin:0 auto 1.6cqw;font-size:clamp(1.4rem,10cqw,2.8rem);flex:none}
+.t>*:not(.av){max-width:76cqw}
+.t .q{white-space:nowrap}
+.t .av{color:#111;width:48cqw;height:48cqw;margin:0 auto 1.2cqw;font-size:clamp(1.6rem,13cqw,3.6rem);flex:none}
 .t h3{font-size:clamp(.95rem,5.6cqw,1.3rem)}
 .t .pos,.t>div:not(.av):not(.bn){font-size:clamp(.72rem,3.7cqw,.95rem);line-height:1.25}
 .t .q{font-size:clamp(.7rem,3.4cqw,.88rem)!important;padding:.2em .9em}
