@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Twinkle Stars Preschool | Where Little Dreams Shine Bright</title>
+<title>Twinkle Stars Preschool</title>
 <meta name="description" content="Twinkle Stars Preschool in Gandhi Nagar, Chennai: joyful early learning, safe facilities and caring teachers for little stars.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,13 +31,13 @@ header{position:fixed;inset:0 0 auto;z-index:50;height:70px;display:flex;align-i
 header.sc{background:transparent;box-shadow:none;pointer-events:none}
 header.sc .logo{opacity:0;transform:translateY(-20px)}
 header.sc .burger{pointer-events:auto}
-.burger{position:fixed;top:7px;right:max(12px,3%);z-index:70;width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,#ff3d81,#7b2ff7);color:#fff;box-shadow:0 10px 22px -6px rgba(123,47,247,.55);font-size:1.9rem;line-height:1;cursor:pointer;transition:transform .3s}
+.burger{position:fixed;top:7px;right:max(12px,3%);z-index:70;width:56px;height:56px;border-radius:50%;border:2px solid #0a1f44;background:#d4af37;color:#0a1f44;box-shadow:0 8px 18px -6px rgba(10,31,68,.55);font-size:1.9rem;line-height:1;cursor:pointer;transition:transform .3s}
 .burger:hover{transform:rotate(90deg) scale(1.08)}
-.menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,84vw);z-index:60;background:linear-gradient(160deg,#7b6cff,#ff7eb3 65%,#ffb86b);display:flex;flex-direction:column;gap:6px;padding:88px 22px 24px;border-radius:32px 0 0 32px;box-shadow:-20px 0 50px rgba(43,42,76,.3);transform:translateX(105%);transition:transform .45s cubic-bezier(.7,0,.2,1),visibility .45s;visibility:hidden;overflow-y:auto}
+.menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,84vw);z-index:60;background:#0a1f44;border-left:3px solid #d4af37;display:flex;flex-direction:column;gap:6px;padding:88px 22px 24px;border-radius:32px 0 0 32px;box-shadow:-20px 0 50px rgba(6,20,46,.5);transform:translateX(105%);transition:transform .45s cubic-bezier(.7,0,.2,1),visibility .45s;visibility:hidden;overflow-y:auto}
 .menu.open{transform:none;visibility:visible}
-.menu a{font:700 1.3rem 'Baloo 2';color:#fff;text-decoration:none;padding:10px 18px;border-radius:16px;transition:.25s}
-.menu a:hover,.menu a.on{background:#fff;color:#7b6cff;transform:translateX(-6px)}
-.close{position:absolute;top:12px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;font-size:1.3rem;cursor:pointer}
+.menu a{font:700 1.3rem 'Baloo 2';color:#d4af37;text-decoration:none;padding:10px 18px;border-radius:16px;transition:.25s}
+.menu a:hover,.menu a.on{background:#d4af37;color:#0a1f44;transform:translateX(-6px)}
+.close{position:absolute;top:12px;right:16px;width:46px;height:46px;border-radius:50%;border:2px solid #0a1f44;background:#d4af37;color:#0a1f44;font-size:1.3rem;font-weight:700;cursor:pointer}
 .bk{position:fixed;inset:0;z-index:55;background:rgba(43,42,76,.45);opacity:0;visibility:hidden;transition:.4s}
 .bk.open{opacity:1;visibility:visible}
 /* hero */
@@ -66,7 +66,7 @@ header.sc .burger{pointer-events:auto}
 .logobox img{position:relative;z-index:1}
 @keyframes morph{50%{border-radius:56% 44% 46% 54%/44% 56% 44% 56%}}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.stat{position:relative;border-radius:28px;padding:22px 10px 18px;text-align:center;color:#fff;background:var(--g);border:4px solid #fff;box-shadow:0 12px 0 -4px var(--c),0 22px 30px -10px var(--c);transition:transform .3s;overflow:hidden}
+.stat{position:relative;border-radius:28px;padding:22px 10px 18px;text-align:center;color:#fff;background:var(--g);border:4px solid #000;box-shadow:0 12px 0 -4px var(--c),0 22px 30px -10px var(--c);transition:transform .3s;overflow:hidden}
 .stat:before{content:"";position:absolute;width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,.22);top:-30px;right:-24px}
 .stat:hover{transform:translateY(-6px) rotate(-1.5deg)}
 .stat em{font-style:normal;display:block;font-size:1.8rem}
@@ -76,7 +76,7 @@ header.sc .burger{pointer-events:auto}
 #contact{background:#fff}
 #gallery{background:#fff}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.cc{display:flex;gap:16px;align-items:center;padding:16px 20px;border-radius:70px 22px 22px 70px;text-decoration:none;color:var(--t,#111);background:linear-gradient(135deg,var(--c),var(--c2))!important;border:3px solid #fff;box-shadow:6px 6px 0 rgba(43,42,76,.22);transition:transform .3s,box-shadow .3s}
+.cc{display:flex;gap:16px;align-items:center;padding:16px 20px;border-radius:70px 22px 22px 70px;text-decoration:none;color:var(--t,#111);background:linear-gradient(135deg,var(--c),var(--c2))!important;border:3px solid #000;box-shadow:6px 6px 0 rgba(43,42,76,.22);transition:transform .3s,box-shadow .3s}
 .cc:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 rgba(43,42,76,.28)}
 .cc i{font-style:normal;font-size:1.8rem;width:56px;height:56px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none;transition:transform .4s}
 .cc:hover i{transform:rotate(360deg)}
@@ -119,7 +119,7 @@ header.sc .burger{pointer-events:auto}
 .av{width:140px;height:140px;border-radius:50%;margin:0 auto 16px;border:6px solid #fff;box-shadow:0 10px 24px -6px rgba(0,0,0,.25);overflow:hidden;background:#fff;display:grid;place-items:center;font:800 2.6rem 'Baloo 2';position:relative}
 .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bn{height:96px;margin:0 -22px;background:rgba(255,255,255,.4) radial-gradient(circle at 18% 120%,rgba(255,255,255,.55) 0 28%,transparent 29%),radial-gradient(circle at 88% 0,rgba(255,255,255,.4) 0 24%,transparent 25%)}
-.t{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;gap:1px;border:6px solid #fff;box-shadow:0 0 0 4px var(--c),var(--sh)}
+.t{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;gap:1px;border:6px solid #000;box-shadow:0 0 0 4px var(--c),var(--sh)}
 .t .bn{display:none}
 .t{container-type:inline-size}
 .t>*:not(.av){max-width:76cqw}
@@ -134,7 +134,7 @@ header.sc .burger{pointer-events:auto}
 .t .q{display:inline-block;margin-top:10px;color:#111;background:#fff;border-radius:30px;padding:4px 14px;font-size:.88rem;font-weight:700}
 /* reviews */
 #reviews{background:#fff}
-.rate{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;background:#0a1f44;color:#d4af37;border-radius:30px;padding:18px 30px;box-shadow:var(--sh);width:fit-content;margin:0 auto 36px}
+.rate{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;background:#0a1f44;color:#d4af37;border:3px solid #d4af37;border-radius:30px;padding:18px 30px;box-shadow:var(--sh);width:fit-content;margin:0 auto 36px}
 .rate b{font:800 3.2rem 'Baloo 2'}
 .stars{color:#d4af37;letter-spacing:2px}
 .car{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start;padding:10px 0 6px}
@@ -167,6 +167,23 @@ main section:not(#about)::after{content:"★";position:absolute;top:-17px;left:5
 .btn{animation:wob 3s ease-in-out infinite}
 @keyframes wob{0%,90%,100%{transform:none}95%{transform:scale(1.07) rotate(-2deg)}}
 
+/* floating stars (behind content) */
+.sbg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.sbg i{position:absolute;top:105%;font-style:normal;line-height:1;color:var(--sc);font-size:var(--s);opacity:0;animation:sfloat var(--d) linear infinite;animation-delay:var(--dl)}
+@keyframes sfloat{0%{top:105%;opacity:0}8%{opacity:.9}92%{opacity:.9}100%{top:-8%;opacity:0}}
+@media(max-width:600px){.sbg i:nth-child(n+19){display:none}}
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;background:radial-gradient(circle at 50% 40%,#16377a,#0a1f44 60%,#06142e);color:#d4af37;transition:opacity .6s,visibility .6s}
+#loader.hide{opacity:0;visibility:hidden}
+#loader .ls{font-size:clamp(4rem,18vw,6.5rem);line-height:1;animation:lspin 4s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,210,63,.7))}
+#loader .ln{font:800 clamp(1.3rem,6vw,2.4rem)/1.1 'Baloo 2',cursive;text-transform:uppercase;letter-spacing:.06em}
+#loader .lt{color:#e8eefc;font-size:clamp(.9rem,3.6vw,1.1rem)}
+#loader .bar{width:min(260px,70vw);height:8px;border-radius:8px;background:rgba(255,255,255,.18);overflow:hidden;margin-top:8px}
+#loader .bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#d4af37,#fff3b0,#d4af37);animation:lbar 4s linear forwards}
+.ltw{position:absolute;color:#ffd23f;animation:twinkle 1.6s ease-in-out infinite;animation-delay:var(--l,0s)}
+@keyframes lspin{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.15) rotate(180deg)}}
+@keyframes lbar{to{width:100%}}
+body.loading{overflow:hidden}
 /* admissions + footer */
 #admissions{background:linear-gradient(135deg,#0a1f44,#123a7a 55%,#0a1f44);color:#fff;text-align:center}
 #admissions .h2{color:#d4af37}
@@ -190,16 +207,17 @@ footer .row{padding:4px 0;font-size:.95rem}
 .soc{display:flex;gap:10px;margin-top:16px}
 .soc a{width:42px;height:42px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.6)}
 .soc a:hover{background:#d4af37;transform:translateY(-3px)}
-.fbar{max-width:1180px;margin:46px auto 0;padding:20px 0 24px;border-top:1px solid rgba(212,175,55,.35);display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;font-size:.88rem}
+.fbar{max-width:1180px;margin:46px auto 0;padding:20px 0 24px;border-top:1px solid rgba(212,175,55,.35);display:flex;flex-direction:column;gap:8px;justify-content:center;align-items:center;text-align:center;font-size:.88rem}
 .fbar a{display:inline;padding:0}
 @media(max-width:900px){.ft{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.ft,.vi{grid-template-columns:1fr}.fbar{justify-content:center;text-align:center;padding-bottom:84px}.adm .btn{width:100%;justify-content:center}}
 @media(max-width:900px){.hero .wrap,.two,.fg{grid-template-columns:1fr}.hero{text-align:center}.hero p{margin-inline:auto}.ctas{justify-content:center}.six{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.car{grid-template-columns:1fr 1fr}}
-@media(max-width:580px){header{padding:0 54px}.burger{width:42px;height:42px;font-size:1.4rem;top:14px;right:8px}section{padding:70px 5%}.six{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.car{grid-template-columns:1fr}.stat{padding:16px 6px 12px;border-radius:20px}.stat .lbl{font-size:.8rem}.stats{gap:14px}.logo{letter-spacing:.2px}}
+@media(max-width:580px){header{padding:0 8px}.logo{font-size:clamp(.7rem,5.6vw,2rem)}.burger{width:46px;height:46px;font-size:1.5rem;top:78px;right:12px}section{padding:70px 5%}.six{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.car{grid-template-columns:1fr}.stat{padding:16px 6px 12px;border-radius:20px}.stat .lbl{font-size:.8rem}.stats{gap:14px}.logo{letter-spacing:.2px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv-in,.sx{opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body class="loading">
+<div id="loader" role="status" aria-label="Loading"><span class="ltw" style="top:14%;left:16%">✦</span><span class="ltw" style="top:22%;right:18%;--l:.5s">✦</span><span class="ltw" style="bottom:18%;left:22%;--l:1s">✦</span><span class="ltw" style="bottom:26%;right:14%;--l:.3s">✦</span><div class="ls">⭐</div><div class="ln">Twinkle Stars Preschool</div><div class="bar"><i></i></div></div>
 <header>
   <a class="logo" href="#top">Twinkle Stars Preschool</a>
   <button class="burger" id="open" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -285,7 +303,6 @@ footer .row{padding:4px 0;font-size:.95rem}
 <section id="admissions">
   <div class="wrap">
     <h2 class="h2 rv-in">Visit Us for Admissions</h2>
-    <p class="lead rv-in">Admissions are open. Come and see our classrooms, meet our teachers and find out how your little star will learn, play and shine with us.</p>
     <div class="adm rv-in">
       <a class="btn" href="tel:9876543210">📞 Call Now</a>
       <a class="btn wa2" href="https://wa.me/919876543210?text=Hello%20Twinkle%20Stars%20Preschool%2C%20I%20would%20like%20to%20know%20about%20admissions" target="_blank" rel="noopener">💬 WhatsApp Us</a>
@@ -302,8 +319,7 @@ footer .row{padding:4px 0;font-size:.95rem}
 
 <footer>
   <div class="ft">
-    <div><div class="brand">Twinkle Stars Preschool</div><p>A caring preschool in Gandhi Nagar, Chennai, helping every little star learn, play and shine.</p>
-      <div class="soc"><a href="https://www.instagram.com/twinklestars_preschool" target="_blank" rel="noopener" aria-label="Instagram">📸</a><a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a><a href="mailto:tspreschool@gmail.com" aria-label="Email">✉️</a></div></div>
+    <div><div class="brand">Twinkle Stars Preschool</div><div class="soc"><a href="https://www.instagram.com/twinklestars_preschool" target="_blank" rel="noopener" aria-label="Instagram">📸</a><a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a><a href="mailto:tspreschool@gmail.com" aria-label="Email">✉️</a></div></div>
     <div><h3>Quick Links</h3><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#facilities">Facilities</a><a href="#activities">Activities</a><a href="#team">Our Team</a><a href="#reviews">Reviews</a><a href="#admissions">Admissions</a></div>
     <div><h3>Contact Us</h3><div class="row">🏫 No-7, Gandhi Nagar, Chennai</div><a href="tel:9876543210">📞 9876543210</a><a href="mailto:tspreschool@gmail.com">✉️ tspreschool@gmail.com</a><a href="https://www.instagram.com/twinklestars_preschool" target="_blank" rel="noopener">📸 @twinklestars_preschool</a></div>
     <div><h3>School Hours</h3><div class="row">🕘 9:00 AM – 3:00 PM</div></div>
@@ -350,6 +366,12 @@ addEventListener('scroll',()=>{hd.classList.toggle('sc',scrollY>40);const y=scro
 document.querySelectorAll('.hero .fl').forEach((f,i)=>f.style.marginTop=(scrollY*.05*(i%2?1:-1))+'px')},{passive:true});
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('sxin');so.unobserve(el);setTimeout(()=>el.classList.remove('sx','sxin'),1100)}}),{threshold:.06});
 document.querySelectorAll('main section,footer').forEach(el=>{el.classList.add('sx');so.observe(el)});
+const SC=['#ffc400','#b79cff','#ff8cc0','#5cc2ff','#ffa04d','#4fe0a0'];
+document.querySelectorAll('#about,#contact,#gallery,#facilities,#activities,#team,#reviews').forEach((sec,si)=>{const w=document.createElement('div');w.className='sbg';w.setAttribute('aria-hidden','true');
+for(let k=0;k<34;k++){const q=(k*.618+si*.37)%1,i=document.createElement('i');i.textContent=k%3?'★':'✦';
+i.style.cssText=`left:${Math.round(((k*29+si*23+(k%7)*3)%96)+2)}%;--s:${13+Math.round(q*11)}px;--d:${16+Math.round(((k*7+si*3)%11))}s;--dl:-${Math.round(((k*5+si*7)%24))}s;--t:${(12+(k%5)*4)/10}s;--sc:${SC[(k+si)%6]}`;w.appendChild(i)}
+sec.prepend(w)});
+setTimeout(()=>{const l=$('#loader');l.classList.add('hide');document.body.classList.remove('loading');setTimeout(()=>l.remove(),700)},4000);
 </script>
 </body>
 </html>
